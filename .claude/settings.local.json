@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:goflightlabs.com)",
+      "WebFetch(domain:app.goflightlabs.com)",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(go mod *)",
+      "Bash(FLIGHTLABS_ACCESS_KEY=test ./flightlabs-mcp)",
+      "Bash(python3 -m json.tool)",
+      "Bash(go vet *)",
+      "Bash(gofmt -l .)",
+      "Bash(gofmt -w client.go tools.go)",
+      "WebFetch(domain:www.goflightlabs.com)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(go build *)",
+      "Bash(python3 -c \"import sys,json; print\\(len\\(json.load\\(sys.stdin\\)['result']['tools']\\),'tools'\\)\")"
+    ]
+  }
+}
